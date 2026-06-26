@@ -1,4 +1,4 @@
-# Anomaly Predictor & Detector 🚀
+# AI-Powered-Financial-Transaction-Anomaly-Detection-System🚀
 
 A full-stack web application designed to track transactions and automatically detect anomalies (suspicious financial transactions) using multiple statistical and mathematical models. Built with a React frontend, Node.js/Express backend, and MySQL database.
 
